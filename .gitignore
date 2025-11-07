@@ -1,0 +1,53 @@
+# Ignore all assets by default
+Assets/*
+
+# Allow only essential folders
+!Assets/Scripts/
+!Assets/Scenes/
+!Assets/Prefabs/
+
+# But still ignore meta files inside folders we ignore? No. Keep meta for allowed ones:
+!Assets/Scripts/**/*.meta
+!Assets/Scenes/**/*.meta
+!Assets/Prefabs/**/*.meta
+
+# Unity project essentials
+!ProjectSettings/
+!Packages/
+
+# Ignore common Unity-generated directories
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# IDE / Build clutter
+*.csproj
+*.sln
+*.user
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.vcxproj*
+*.suo
+*.tmp
+*.svd
+
+# Rider / VS Code
+.vscode/
+.idea/
+
+# Unity Collab / Plastic
+.plastic/
+.collab/
+
+# Generated build files
+*.apk
+*.aab
+*.exe
+*.app
+*.unitypackage
